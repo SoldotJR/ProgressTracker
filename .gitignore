@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Local database
+data/*.db
+data/*.db-*
+
+# Environment
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
